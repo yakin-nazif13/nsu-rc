@@ -17,8 +17,8 @@
     <meta property="og:description" content="Drive a 45 cm RC car around the campus of North South University in Dhaka, right in the browser." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 7'%3E%3Cpath fill='%23e9c88f' d='M0 0h7v7H0z'/%3E%3Cpath fill='%23a5161a' d='M3 1h1v1h2v3H4v1H3V5H1V2h2z'/%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="./assets/index-DGkmLmKl.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bj4L3Nvc.css">
+    <script type="module" crossorigin src="./assets/index-EDnpgxoN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BQPN7BhJ.css">
   </head>
   <body>
     <canvas id="view"></canvas>
@@ -33,7 +33,6 @@
     <div id="hud" hidden>
       <div id="drift" data-state="off"><b></b><span></span></div>
       <p id="hint" hidden>Stuck? <span class="keys">Press <kbd>R</kbd></span><span class="thumbs">Tap <svg><use href="#i-reset" /></svg></span></p>
-      <p id="say" role="status"></p>
       <div id="dash">
         <p><b id="speed">0</b> km/h</p>
         <div id="boost" role="meter" aria-label="Boost" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"></div>
@@ -49,6 +48,8 @@
         <div id="pedals" role="group" aria-label="Pedals"><b data-key="boost">Boost</b><b data-key="drift">Drift</b><b data-key="brake">Brake</b><b data-key="gas">Gas</b></div>
       </div>
     </div>
+
+    <p id="say" role="status"></p>
 
     <main id="menu" data-state="loading">
       <div class="panel">
